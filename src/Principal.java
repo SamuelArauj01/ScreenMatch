@@ -80,6 +80,8 @@ public class Principal {
         episodio1.setTotalVisualizacoes(100);
         filtro.Filtra(episodio1);
 
+        Filme filmeDoSamuel = new Filme();
+
 
     }
 }
